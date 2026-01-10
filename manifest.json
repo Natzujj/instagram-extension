@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
   "name": "Instagram Video Controller",
-  "version": "1.0",
-  "description": "Controle volume e tempo dos vídeos no Instagram.",
+  "version": "2.0",
+  "description": "Control the volume and duration of videos on Instagram.",
+  "author": "Natzuj",
   "permissions": ["scripting", "activeTab"],
   "content_scripts": [
     {
